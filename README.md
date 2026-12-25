@@ -42,4 +42,4 @@ Everything ends in [`src/report.ts`](src/report.ts): a report for a person, whic
 
 ---
 
-Horacio Parisotto · Senior Full-Stack & AI Engineer · [Portfolio](https://www.horacioparisotto.com/) · [LinkedIn](https://www.linkedin.com/in/horacioparisotto/)
+Horacio Parisotto · Senior / Lead Full-Stack, Search & AI Engineer · [Portfolio](https://www.horacioparisotto.com/) · [LinkedIn](https://www.linkedin.com/in/horacioparisotto/)
