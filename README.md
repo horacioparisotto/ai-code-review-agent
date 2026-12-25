@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/horacioparisotto/ai-code-review-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/horacioparisotto/ai-code-review-agent/actions/workflows/ci.yml)
 
+![ai-code-review-agent: 750+ review comments mined into 29 conventions, applied by a Claude Code skill.](docs/banner.png)
+
 A self-gating AI code review agent I built for a **confidential client**. I mined about **750 substantive review comments across 1,300+ pull requests** into an explicit knowledge base of 29 review conventions, then built a Claude Code skill that applies it to real, open pull requests from the team, safely and with a human in the loop. On live reviews the agent does the breadth, and I trace what it surfaces down to the root cause.
 
 > **Rewritten from scratch to protect client code and the client's identity.** The real conventions, quotes and repositories stay with the client. In the real agent the LLM makes most judgment calls, guided by the skill and the knowledge base. This repo shows that workflow, plus the deterministic parts around it, as tested TypeScript.
@@ -11,6 +13,8 @@ Full case study: [horacioparisotto.com](https://www.horacioparisotto.com/)
 ```bash
 npm ci && npm test
 ```
+
+![Every test passing locally; the same suite runs in CI on each push.](docs/tests.png)
 
 ## Patterns
 
