@@ -8,7 +8,7 @@ A self-gating AI code review agent I built for a **confidential client**. I mine
 
 > **Rewritten from scratch to protect client code and the client's identity.** The real conventions, quotes and repositories stay with the client. In the real agent the LLM makes most judgment calls, guided by the skill and the knowledge base. This repo shows that workflow, plus the deterministic parts around it, as tested TypeScript.
 
-Full case study: [horacioparisotto.com](https://www.horacioparisotto.com/)
+Full case study: [horacioparisotto.com](https://horacioparisotto.com/)
 
 ```bash
 npm ci && npm test
@@ -46,4 +46,4 @@ Everything ends in [`src/report.ts`](src/report.ts): a report for a person, whic
 
 ---
 
-Horacio Parisotto · Senior / Lead Full-Stack, Search & AI Engineer · [Portfolio](https://www.horacioparisotto.com/) · [LinkedIn](https://www.linkedin.com/in/horacioparisotto/)
+Horacio Parisotto · Senior / Lead Full-Stack, Search & AI Engineer · [Portfolio](https://horacioparisotto.com/) · [LinkedIn](https://www.linkedin.com/in/horacioparisotto/)
