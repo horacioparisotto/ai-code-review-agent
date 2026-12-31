@@ -8,7 +8,8 @@ A self-gating AI code review agent I built for a **confidential client**. I mine
 
 > **Rewritten from scratch to protect client code and the client's identity.** The real conventions, quotes and repositories stay with the client. In the real agent the LLM makes most judgment calls, guided by the skill and the knowledge base. This repo shows that workflow, plus the deterministic parts around it, as tested TypeScript.
 
-Full case study: [horacioparisotto.com](https://horacioparisotto.com/)
+Full case study: [horacioparisotto.com](https://horacioparisotto.com/)<br>
+Write-up: [From 750 review comments to a self-gating Claude Code skill](https://horacioparisotto.com/blog/claude-code-review-skill.html)
 
 ```bash
 npm ci && npm test
